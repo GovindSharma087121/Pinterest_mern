@@ -1,0 +1,103 @@
+<!-- <html>
+<header>
+    <link rel="stylesheet" href="/stylesheets/profile.css">
+</header>
+
+<main class="main">
+    <article class="card">
+        <figure class="card__image">
+            <img id="photo-user"
+                src="https://assets.toptal.io/images?url=https%3A%2F%2Fbs-uploads.toptal.io%2Fblackfish-uploads%2Ftalent%2F3628%2Fpicture%2Foptimized%2Fhuge_cfb4e086ffb4370437c73c986106bb60-0e4b0d343a20115601b1be1c1e963167.jpg&width=480&quality=75"
+                alt="Foto de Perfil de Mateo Valenzuela">
+        </figure>
+        <header class="card__info">
+            <h2>username</h2>
+            <h3>@username</h3>
+            <p>
+                some tagline
+            </p>
+            <p>
+                some description
+            </p>
+        </header>
+
+        <button type="button" id="btn-more-info" class="card__btn" aria-controls="more-info" aria-expanded="false">
+            <span>Account Setting</span>
+        </button>
+    </article>
+</main>
+
+</html> -->
+
+<!doctype html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Bootstrap demo</title>
+    <link rel="stylesheet" href="/stylesheets/profile.css">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+</head>
+
+<body>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
+        crossorigin="anonymous"></script>
+
+
+    <main class="main">
+        <article class="cardprofile">
+            <figure class="card__image">
+                <img id="photo-user"
+                    src="https://assets.toptal.io/images?url=https%3A%2F%2Fbs-uploads.toptal.io%2Fblackfish-uploads%2Ftalent%2F3628%2Fpicture%2Foptimized%2Fhuge_cfb4e086ffb4370437c73c986106bb60-0e4b0d343a20115601b1be1c1e963167.jpg&width=480&quality=75"
+                    alt="Foto de Perfil de Mateo Valenzuela">
+            </figure>
+            <header class="card__info">
+                <h2>
+                    <%= user.username %>
+                </h2>
+                <h3>
+                    <%= user.fullname %>
+                </h3>
+                <p class="text-secondary small mb-2">
+                    lorem ipsum dolor sit amet consectetur adipisicing elit. Quisquam, quod.
+                </p>
+                <p class="text-secondary small mb-3">
+                    Lorem ipsum dolor sit amet consectetur adipisicing elit. Quisquam, quod.
+                </p>
+            </header>
+
+            <a href="/logout" class="logout_btn mb-4">Logout</a>
+
+            <form action="/upload" method="post" enctype="multipart/form-data" class="w-100 mt-2 pt-3 border-top">
+                <h6 class="text-secondary text-center mb-3">Upload a new Pin</h6>
+                <div class="mb-2">
+                    <input type="text" name="filecaption" placeholder="Write a caption..." class="form-control form-control-sm shadow-none" required>
+                </div>
+                <div class="mb-2">
+                    <input type="file" name="file" class="form-control form-control-sm shadow-none" required>
+                </div>
+                <button type="submit" class="btn btn-sm btn-danger w-100 mt-2">Create Pin</button>
+            </form>
+        </article>
+
+        <!-- Centered Posts Grid -->
+        <h4 class="mt-5 mb-4 text-center text-dark fw-bold">Your Pins</h4>
+        <div class="cards-container">
+            <% user.posts.forEach(function(post){ %>
+                <div class="card post-card">
+                    <img src="/images/uploads/<%= post.image %>" class="card-img-top" alt="...">
+                    <div class="card-body">
+                        <h5 class="card-title">
+                            <%= post.imageText %>
+                        </h5>
+                    </div>
+                </div>
+            <% }) %>
+        </div>
+    </main>
+</body>
+
+</html>

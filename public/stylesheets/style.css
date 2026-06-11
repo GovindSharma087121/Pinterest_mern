@@ -1,0 +1,184 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: #dae0e6; /* light grey/silver modern background */
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    padding: 20px;
+}
+
+.container {
+    background-color: white;
+    width: 100%;
+    max-width: 440px;
+    padding: 40px 30px;
+    border-radius: 32px; /* modern soft rounded corners like Pinterest */
+    box-shadow: 0 15px 35px rgba(0, 0, 0, 0.1);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.content {
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+}
+
+.img1 {
+    width: 45px;
+    margin-bottom: 15px;
+}
+
+.header {
+    font-size: 28px;
+    font-weight: 600;
+    color: #111;
+    margin-bottom: 25px;
+    letter-spacing: -0.5px;
+    line-height: 1.2;
+}
+
+form {
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    gap: 8px; /* consistent spacing between inputs */
+}
+
+.detail {
+    width: 100%;
+    height: 44px;
+    padding: 12px 16px;
+    font-size: 15px;
+    color: #111;
+    border: 2px solid #cdcdcd;
+    border-radius: 16px; /* soft rounded corners */
+    outline: none;
+    transition: border-color 0.2s ease;
+}
+
+.detail::placeholder {
+    color: #767676;
+}
+
+.detail:focus {
+    border-color: #0076d3; /* focus border color */
+}
+
+h4 {
+    font-size: 14px;
+    font-weight: 600;
+    color: #111;
+    margin: 12px 0;
+    cursor: pointer;
+}
+
+h4:hover {
+    text-decoration: underline;
+}
+
+a {
+    color: #111;
+    text-decoration: none;
+}
+
+a:hover {
+    text-decoration: underline;
+}
+
+.btn {
+    width: 100%;
+    height: 44px;
+    border: none;
+    border-radius: 22px;
+    font-size: 15px;
+    font-weight: 700;
+    cursor: pointer;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    transition: background-color 0.2s ease, opacity 0.2s ease;
+    text-decoration: none;
+}
+
+.int {
+    background-color: #e60023; /* Pinterest Red */
+    color: white;
+    margin-top: 10px;
+}
+
+.int:hover {
+    background-color: #ad081b;
+}
+
+.or {
+    font-size: 12px;
+    font-weight: 700;
+    color: #767676;
+    margin: 15px 0;
+}
+
+.fbk {
+    background-color: #1877f2; /* Facebook Blue */
+    color: white;
+    margin-bottom: 8px;
+}
+
+.fbk a {
+    color: white;
+    margin-left: 8px;
+    font-weight: 700;
+}
+
+.fbk:hover {
+    background-color: #166fe5;
+}
+
+.ggl {
+    background-color: #f1f1f1;
+    color: #111;
+}
+
+.ggl a {
+    color: #111;
+    margin-left: 8px;
+    font-weight: 700;
+}
+
+.ggl:hover {
+    background-color: #e4e4e4;
+}
+
+footer {
+    width: 100%;
+    margin-top: 25px;
+}
+
+footer p {
+    font-size: 11px;
+    color: #767676;
+    line-height: 1.4;
+    margin-bottom: 15px;
+}
+
+footer hr {
+    border: none;
+    border-top: 1px solid #e1e1e1;
+    margin-bottom: 15px;
+}
+
+footer a {
+    font-size: 13px;
+    font-weight: 700;
+    color: #111;
+}
